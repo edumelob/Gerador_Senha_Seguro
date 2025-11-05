@@ -1,0 +1,13 @@
+
+---
+
+##  Exemplo de uso
+
+```bash
+🔐 GERADOR DE SENHAS SEGURAS 🔐
+Tamanho da senha: 12
+Incluir números? (s/n): s
+Incluir símbolos? (s/n): s
+
+✅ Senha gerada: bG7@Wm2#XqZr
+💾 Senha salva em 'passwords.txt'
